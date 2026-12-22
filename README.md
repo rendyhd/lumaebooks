@@ -14,7 +14,9 @@
   <p>Android and iPhone · Audiobookshelf or Grimmory · In testing</p>
 
   <p>
-    <a href="https://github.com/rendyhd/lumaebooks/releases/latest"><strong>Android APK</strong></a>
+    <a href="#join-the-test"><strong>Join the test</strong></a>
+    ·
+    <a href="https://github.com/rendyhd/lumaebooks/releases/latest">Android APK</a>
     ·
     <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.lumae.books%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Frendyhd%2Flumaebooks%22%2C%22author%22%3A%22rendyhd%22%2C%22name%22%3A%22Lumae%20Books%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22lumae-books-.*-universal%5C%5C%5C%5C.apk%5C%22%7D%22%7D">Android via Obtainium</a>
     ·
@@ -53,17 +55,41 @@
 
 ---
 
-## In testing
+## Join the test
 
-Lumae Books is being tested on Android and iPhone, and isn't in the App Store or
-on Google Play yet.
+Lumae Books isn't in the App Store or open to everyone on Google Play yet. Until
+it is, you can test it.
 
-- **Android:** install the APK from [Releases](https://github.com/rendyhd/lumaebooks/releases),
-  or [add it to Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.lumae.books%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Frendyhd%2Flumaebooks%22%2C%22author%22%3A%22rendyhd%22%2C%22name%22%3A%22Lumae%20Books%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22lumae-books-.*-universal%5C%5C%5C%5C.apk%5C%22%7D%22%7D)
-  for each new build. The APK is the one Google Play makes, signed with Google
-  Play's key, so once Lumae Books is on Google Play, it updates this install
-  and keeps your books, places and settings.
-- **iPhone:** not available yet.
+### On Android
+
+1. **Join the group.** Open the
+   [lumae-books-beta group](https://groups.google.com/g/lumae-books-beta) and tap
+   **Join group**. Use the Google account you use for Google Play on your phone.
+   If it says you don't have permission, sign in first.
+2. **Become a tester.** With the same account, open
+   [the test on Google Play](https://play.google.com/apps/testing/com.lumae.books)
+   and tap **Become a tester**.
+3. **Install.** Follow the link to Google Play on that page. If Google Play can't
+   find Lumae Books yet, try again a little later.
+
+Please stay in the test for at least 14 days: Google asks for that before Lumae
+Books can open to everyone. The group shows me the email address you join with,
+and hides it from other members.
+
+Without Google Play, install the APK from
+[Releases](https://github.com/rendyhd/lumaebooks/releases), or
+[add it to Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.lumae.books%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Frendyhd%2Flumaebooks%22%2C%22author%22%3A%22rendyhd%22%2C%22name%22%3A%22Lumae%20Books%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22lumae-books-.*-universal%5C%5C%5C%5C.apk%5C%22%7D%22%7D)
+to get new builds as they're posted there. It's signed with Google Play's key, so
+you can switch to Google Play later and keep your books, places and settings.
+
+### On iPhone
+
+1. **Get TestFlight.** Install
+   [TestFlight](https://apps.apple.com/app/testflight/id899247664), Apple's app
+   for test builds, from the App Store.
+2. **Join and install.** On your iPhone, open
+   [the Lumae Books test](https://testflight.apple.com/join/e2qkCZV2), tap
+   **Accept**, then **Install**. New builds arrive through TestFlight.
 
 It's a separate app from [Lumae Music](https://github.com/rendyhd/lumae), with
 its own library. You don't need one for the other.
@@ -127,7 +153,7 @@ its own library. You don't need one for the other.
 | | |
 | --- | --- |
 | **Your books** | [Audiobookshelf](https://www.audiobookshelf.org) 2.38.0 or newer, [Grimmory](https://github.com/grimmory-tools/grimmory), or both: a book on both shows once. Or audiobook files and EPUBs in a folder on your phone, on Android also on an SD card. Or just podcasts. |
-| **Your phone** | Android 7.0 or newer: a phone, foldable or e-ink device. Not tablets. |
+| **Your phone** | An Android phone, foldable or e-ink device on Android 7.0 or newer, or an iPhone. Not tablets or iPad. |
 | **For Read aloud** | An EPUB with narration, or an audiobook and its EPUB kept offline and linked. Lining up a linked pair as it plays takes a phone fast enough to hear ahead of the voice. |
 
 Lumae Books doesn't need Lumae Music, AudioMuse-AI or a music server.
@@ -145,13 +171,13 @@ covers what goes where.
 
 Tell me what works, and what felt slow, confusing or lost your place.
 
-For problems, include your phone and its Android version, your server
+For problems, include your phone and its Android or iOS version, your server
 (Audiobookshelf or Grimmory) and its version, the book's format (for example
 M4B, MP3 or EPUB), and what you were doing. In the app, **Settings → About &
 help → Export diagnostic log** makes a log of what happened; look it over and
 please email it rather than posting it in a public issue.
 
-**[Android APK](https://github.com/rendyhd/lumaebooks/releases/latest)** ·
+**[Join the test](#join-the-test)** ·
 **[Open an issue](https://github.com/rendyhd/lumaebooks/issues)** ·
 **[lumaemusic.app/books](https://lumaemusic.app/books/)** ·
 **[Support on Ko-fi](https://ko-fi.com/rendyhd)** ·
